@@ -1972,3 +1972,12 @@
 20261128|fulmine|MI,TO|12|0|ambata:79;ambo:39-79;ambo:19-79;ambo:59-79;quartina:19-39-59-79|cadenza, coppie ((79, 19), (39, 59))|
 20261128|fulmine|MI,TO|12|0|ambata:79;ambo:29-79;ambo:69-79;ambo:19-79;quartina:19-29-69-79|cadenza, coppie ((79, 19), (29, 69))|
 20261128|lottofacile1|PA,TO|10|0|ambata:50;ambo:46-50;ambo:50-64;terzina:46-50-64|pos 2-4 somma 44|
+20261201|ambosecco_caotico|BA,PA,MI|10|1|ambo:17-81;ambo:81-88|A=19 su BA/PA, B=71 su MI|
+20261201|ambosecco_caotico|NA,TO,GE|10|1|ambo:66-75;ambo:66-81|A=84 su NA/TO, B=6 su GE|
+20261201|lottofacile1|BA,CA|10|0|ambata:40;ambo:35-40;ambo:40-53;terzina:35-40-53|pos 4-5 somma 55|
+20261201|lottofacile1|BA,RM|10|0|ambata:64;ambo:35-64;ambo:53-64;terzina:35-53-64|pos 4-5 somma 55|
+20261201|lottofacile1|BA,VE|10|0|ambata:48;ambo:44-48;ambo:48-49;terzina:44-48-49|pos 2-4 somma 46|
+20261201|lottofacile1|CA,RM|10|0|ambata:44;ambo:44-45;ambo:44-54;terzina:44-45-54|pos 1-5 somma 45|
+20261201|lottofacile1|CA,RM|10|0|ambata:64;ambo:35-64;ambo:53-64;terzina:35-53-64|pos 4-5 somma 55|
+20261201|fulmine|FI,PA|12|0|ambata:57;ambo:17-57;ambo:47-57;ambo:27-57;quartina:17-27-47-57|cadenza, coppie ((17, 57), (47, 27))|
+20261201|lottofacile4|GE,NA|14|1|ambata:19;ambo:19-64;ambo:19-49;ambo:19-79;terzina:49-64-79|pos 1-4 orizzontale|

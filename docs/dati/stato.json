@@ -1,7 +1,7 @@
 {
- "aggiornato_il": "2026-12-01T09:18:40",
- "concorsi": 7426,
- "estrazioni": 77561,
+ "aggiornato_il": "2026-12-02T15:59:03",
+ "concorsi": 7427,
+ "estrazioni": 77572,
  "metodi": {
   "ambosecco_caotico": "Ambo Secco Caotico — Antonio Longo",
   "fulmine": "Fulmine — Osvaldo Manara",
@@ -11,7 +11,7 @@
   "unsoloambosecco": "Un Solo Ambo Secco"
  },
  "ordine_di_estrazione": true,
- "previsioni": 2685,
+ "previsioni": 2694,
  "prima_estrazione": "1939-01-07",
  "quota_crescenti": 0.0082,
  "ruote": {
@@ -26,5 +26,5 @@
   "TO": "Torino",
   "VE": "Venezia"
  },
- "ultima_estrazione": "2026-11-28"
+ "ultima_estrazione": "2026-12-01"
 }
