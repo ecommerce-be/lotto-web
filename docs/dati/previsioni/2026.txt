@@ -1981,3 +1981,10 @@
 20261201|lottofacile1|CA,RM|10|0|ambata:64;ambo:35-64;ambo:53-64;terzina:35-53-64|pos 4-5 somma 55|
 20261201|fulmine|FI,PA|12|0|ambata:57;ambo:17-57;ambo:47-57;ambo:27-57;quartina:17-27-47-57|cadenza, coppie ((17, 57), (47, 27))|
 20261201|lottofacile4|GE,NA|14|1|ambata:19;ambo:19-64;ambo:19-49;ambo:19-79;terzina:49-64-79|pos 1-4 orizzontale|
+20261203|ambosecco_caotico|BA,NA,RM|10|1|ambo:6-24;ambo:34-89|A=6 su BA/NA, B=84 su RM|
+20261203|ambosecco_caotico|FI,VE,TO|10|1|ambo:2-68;ambo:78-89|A=2 su FI/VE, B=88 su TO|
+20261203|ambosecco_caotico|GE,TO,CA|10|1|ambo:73-88;ambo:81-88|A=82 su GE/TO, B=8 su CA|
+20261203|ambosecco_caotico|NA,PA,BA|10|1|ambo:21-71;ambo:21-82|A=79 su NA/PA, B=11 su BA|
+20261203|lottofacile5|PA|10|0|ambata:90;ambata:45;ambo:12-90;ambo:57-90;ambo:12-45;ambo:45-57;quartina:12-42-72-90;quartina:27-57-87-90;quartina:12-42-45-72;quartina:27-45-57-87|rilevamento 33-78|
+20261203|lottofacile1|CA,GE|10|0|ambata:50;ambo:29-50;ambo:22-50;terzina:22-29-50|pos 1-3 somma 61|
+20261203|lottofacile1|GE,MI|10|0|ambata:72;ambo:64-72;ambo:46-72;terzina:46-64-72|pos 1-5 somma 26|
