@@ -5147,7 +5147,61 @@
  {
   "anche_tutte": false,
   "avviso": null,
-  "chiave": "57a8bd83e750",
+  "chiave": "0e9c71114f6a",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-01",
+  "metodo": "lottofacile1",
+  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
+  "nota": "pos 1-5 somma 45",
+  "per_anno": 1053,
+  "ruote": [
+   "CA",
+   "RM"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     44
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     44,
+     45
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     44,
+     54
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     44,
+     45,
+     54
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
+  "chiave": "1f78e35c1a8d",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-01",
@@ -5156,7 +5210,7 @@
   "nota": "pos 4-5 somma 55",
   "per_anno": 1053,
   "ruote": [
-   "BA",
+   "CA",
    "RM"
   ],
   "sorti": [
@@ -5255,61 +5309,7 @@
  {
   "anche_tutte": false,
   "avviso": null,
-  "chiave": "0e9c71114f6a",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-01",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 1-5 somma 45",
-  "per_anno": 1053,
-  "ruote": [
-   "CA",
-   "RM"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     44
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     44,
-     45
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     44,
-     54
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     44,
-     45,
-     54
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "1f78e35c1a8d",
+  "chiave": "57a8bd83e750",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-01",
@@ -5318,7 +5318,7 @@
   "nota": "pos 4-5 somma 55",
   "per_anno": 1053,
   "ruote": [
-   "CA",
+   "BA",
    "RM"
   ],
   "sorti": [
