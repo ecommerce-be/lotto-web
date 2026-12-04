@@ -2837,43 +2837,6 @@
  {
   "anche_tutte": true,
   "avviso": null,
-  "chiave": "649b8728b57e",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-03",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=6 su BA/NA, B=84 su RM",
-  "per_anno": 630,
-  "ruote": [
-   "BA",
-   "NA",
-   "RM"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     6,
-     24
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     34,
-     89
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
   "chiave": "37eb9f0bda16",
   "colpi": 10,
   "colpi_residui": 10,
@@ -2902,6 +2865,80 @@
     "colpi_residui": 10,
     "numeri": [
      78,
+     89
+    ],
+    "tipo": "ambo"
+   }
+  ]
+ },
+ {
+  "anche_tutte": true,
+  "avviso": null,
+  "chiave": "56499da87860",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-03",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=79 su NA/PA, B=11 su BA",
+  "per_anno": 630,
+  "ruote": [
+   "NA",
+   "PA",
+   "BA"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     21,
+     71
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     21,
+     82
+    ],
+    "tipo": "ambo"
+   }
+  ]
+ },
+ {
+  "anche_tutte": true,
+  "avviso": null,
+  "chiave": "649b8728b57e",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-03",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=6 su BA/NA, B=84 su RM",
+  "per_anno": 630,
+  "ruote": [
+   "BA",
+   "NA",
+   "RM"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     6,
+     24
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     34,
      89
     ],
     "tipo": "ambo"
@@ -2940,43 +2977,6 @@
     "numeri": [
      81,
      88
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "56499da87860",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-03",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=79 su NA/PA, B=11 su BA",
-  "per_anno": 630,
-  "ruote": [
-   "NA",
-   "PA",
-   "BA"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     21,
-     71
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     21,
-     82
     ],
     "tipo": "ambo"
    }
