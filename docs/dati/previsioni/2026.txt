@@ -1988,3 +1988,12 @@
 20261203|lottofacile5|PA|10|0|ambata:90;ambata:45;ambo:12-90;ambo:57-90;ambo:12-45;ambo:45-57;quartina:12-42-72-90;quartina:27-57-87-90;quartina:12-42-45-72;quartina:27-45-57-87|rilevamento 33-78|
 20261203|lottofacile1|CA,GE|10|0|ambata:50;ambo:29-50;ambo:22-50;terzina:22-29-50|pos 1-3 somma 61|
 20261203|lottofacile1|GE,MI|10|0|ambata:72;ambo:64-72;ambo:46-72;terzina:46-64-72|pos 1-5 somma 26|
+20261204|ambosecco_caotico|FI,MI,VE|10|1|ambo:20-63;ambo:20-83|A=70 su FI/MI, B=20 su VE|
+20261204|ambosecco_caotico|FI,GE,RM|10|1|ambo:40-45;ambo:40-85|A=50 su FI/GE, B=40 su RM|
+20261204|ambosecco_caotico|NA,PA,VE|10|1|ambo:43-69;ambo:43-82|A=77 su NA/PA, B=13 su VE|
+20261204|lottofacile1|BA,GE|10|0|ambata:10;ambo:10-31;ambo:10-13;terzina:10-13-31|pos 2-5 somma 59|
+20261204|lottofacile1|BA,VE|10|0|ambata:26;ambo:26-57;ambo:26-75;terzina:26-57-75|pos 3-4 somma 33|
+20261204|lottofacile1|CA,GE|10|0|ambata:72;ambo:56-72;ambo:65-72;terzina:56-65-72|pos 3-4 somma 34|
+20261204|lottofacile4|CA,VE|14|1|ambata:53;ambo:8-53;ambo:53-83;ambo:23-53;terzina:8-23-83|pos 1-4 verticale|
+20261204|lottofacile1|GE,VE|10|0|ambata:24;ambo:18-24;ambo:24-81;terzina:18-24-81|pos 1-2 somma 72|
+20261204|lottofacile1|MI,PA|10|0|ambata:64;ambo:57-64;ambo:64-75;terzina:57-64-75|pos 4-5 somma 33|
