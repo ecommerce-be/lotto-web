@@ -1997,3 +1997,11 @@
 20261204|lottofacile4|CA,VE|14|1|ambata:53;ambo:8-53;ambo:53-83;ambo:23-53;terzina:8-23-83|pos 1-4 verticale|
 20261204|lottofacile1|GE,VE|10|0|ambata:24;ambo:18-24;ambo:24-81;terzina:18-24-81|pos 1-2 somma 72|
 20261204|lottofacile1|MI,PA|10|0|ambata:64;ambo:57-64;ambo:64-75;terzina:57-64-75|pos 4-5 somma 33|
+20261205|ambosecco_caotico|CA,PA,RM|10|1|ambo:28-49;ambo:59-86|A=31 su CA/PA, B=59 su RM|
+20261205|ambosecco_caotico|MI,RM,PA|10|1|ambo:7-48;ambo:17-84|A=53 su MI/RM, B=37 su PA|
+20261205|lottofacile5|BA|10|0|ambata:27;ambo:27-39;ambo:27-84;quartina:9-27-39-69;quartina:24-27-54-84|rilevamento 24-69|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261205|lottofacile5|NA|10|0|ambata:36;ambata:81;ambo:36-84;ambo:36-39;ambo:81-84;ambo:39-81;quartina:24-36-54-84;quartina:9-36-39-69;quartina:24-54-81-84;quartina:9-39-69-81|rilevamento 15-60|
+20261205|fulmine|BA,NA|12|0|ambata:69;ambo:24-69;ambo:15-69;ambo:60-69;quartina:15-24-60-69|figura, coppie ((69, 15), (24, 60))|
+20261205|lottofacile1|BA,RM|10|0|ambata:28;ambo:12-28;ambo:21-28;terzina:12-21-28|pos 2-5 somma 78|
+20261205|lottofacile1|PA,VE|10|0|ambata:66;ambo:8-66;ambo:66-80;terzina:8-66-80|pos 2-3 somma 82|
+20261205|lottofacile1|TO,VE|10|0|ambata:66;ambo:66-66;ambo:66-69|pos 2-5 somma 24|
