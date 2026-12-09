@@ -1,37 +1,10 @@
 [
  {
-  "anche_tutte": true,
-  "avviso": "1, 10, 40, 40, 61, 61",
-  "chiave": "88df71636d15",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "unsoloambosecco",
-  "nome_metodo": "Un Solo Ambo Secco",
-  "nota": "S=11 su",
-  "per_anno": 6,
-  "ruote": [
-   "MI",
-   "PA"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     11,
-     22
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
   "anche_tutte": false,
   "avviso": null,
   "chiave": "92a4c6533122",
   "colpi": 12,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-19",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -43,8 +16,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 10,
-    "colpi_residui": 2,
+    "colpi_giocati": 11,
+    "colpi_residui": 1,
     "numeri": [
      7,
      79
@@ -52,8 +25,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 10,
-    "colpi_residui": 2,
+    "colpi_giocati": 11,
+    "colpi_residui": 1,
     "numeri": [
      16,
      79
@@ -67,7 +40,7 @@
   "avviso": null,
   "chiave": "1992582d23fc",
   "colpi": 12,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-20",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -79,8 +52,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 3,
+    "colpi_giocati": 10,
+    "colpi_residui": 2,
     "numeri": [
      19,
      37
@@ -88,8 +61,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 3,
+    "colpi_giocati": 10,
+    "colpi_residui": 2,
     "numeri": [
      28,
      37
@@ -97,8 +70,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 3,
+    "colpi_giocati": 10,
+    "colpi_residui": 2,
     "numeri": [
      10,
      37
@@ -112,7 +85,7 @@
   "avviso": null,
   "chiave": "5b8003c54721",
   "colpi": 12,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-11-27",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -124,8 +97,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 7,
+    "colpi_giocati": 6,
+    "colpi_residui": 6,
     "numeri": [
      66,
      75
@@ -133,8 +106,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 7,
+    "colpi_giocati": 6,
+    "colpi_residui": 6,
     "numeri": [
      39,
      75
@@ -142,8 +115,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 7,
+    "colpi_giocati": 6,
+    "colpi_residui": 6,
     "numeri": [
      48,
      75
@@ -151,8 +124,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 7,
+    "colpi_giocati": 6,
+    "colpi_residui": 6,
     "numeri": [
      39,
      48,
@@ -168,7 +141,7 @@
   "avviso": null,
   "chiave": "256f96f6ebf2",
   "colpi": 12,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-11-28",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -180,16 +153,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      79
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      29,
      79
@@ -197,8 +170,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      69,
      79
@@ -206,8 +179,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      19,
      79
@@ -215,8 +188,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      19,
      29,
@@ -232,7 +205,7 @@
   "avviso": null,
   "chiave": "9a6766607b74",
   "colpi": 12,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-11-28",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -244,16 +217,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      79
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      39,
      79
@@ -261,8 +234,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      19,
      79
@@ -270,8 +243,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      59,
      79
@@ -279,8 +252,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 8,
+    "colpi_giocati": 5,
+    "colpi_residui": 7,
     "numeri": [
      19,
      39,
@@ -296,7 +269,7 @@
   "avviso": null,
   "chiave": "559ba5eb3da6",
   "colpi": 12,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-01",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -308,16 +281,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 9,
+    "colpi_giocati": 4,
+    "colpi_residui": 8,
     "numeri": [
      57
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 9,
+    "colpi_giocati": 4,
+    "colpi_residui": 8,
     "numeri": [
      17,
      57
@@ -325,8 +298,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 9,
+    "colpi_giocati": 4,
+    "colpi_residui": 8,
     "numeri": [
      47,
      57
@@ -334,8 +307,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 9,
+    "colpi_giocati": 4,
+    "colpi_residui": 8,
     "numeri": [
      27,
      57
@@ -343,8 +316,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 9,
+    "colpi_giocati": 4,
+    "colpi_residui": 8,
     "numeri": [
      17,
      27,
@@ -360,7 +333,7 @@
   "avviso": null,
   "chiave": "d1833fcabf02",
   "colpi": 12,
-  "colpi_residui": 12,
+  "colpi_residui": 11,
   "giorno": "2026-12-05",
   "metodo": "fulmine",
   "nome_metodo": "Fulmine — Osvaldo Manara",
@@ -372,16 +345,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 12,
+    "colpi_giocati": 1,
+    "colpi_residui": 11,
     "numeri": [
      69
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 12,
+    "colpi_giocati": 1,
+    "colpi_residui": 11,
     "numeri": [
      24,
      69
@@ -389,8 +362,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 12,
+    "colpi_giocati": 1,
+    "colpi_residui": 11,
     "numeri": [
      15,
      69
@@ -398,8 +371,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 12,
+    "colpi_giocati": 1,
+    "colpi_residui": 11,
     "numeri": [
      60,
      69
@@ -407,8 +380,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 12,
+    "colpi_giocati": 1,
+    "colpi_residui": 11,
     "numeri": [
      15,
      24,
@@ -420,110 +393,66 @@
   ]
  },
  {
-  "anche_tutte": true,
+  "anche_tutte": false,
   "avviso": null,
-  "chiave": "7ba153463133",
-  "colpi": 14,
-  "colpi_residui": 1,
-  "giorno": "2026-11-13",
-  "metodo": "lottofacile4",
-  "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
-  "nota": "pos 3-4 verticale",
-  "per_anno": 152,
+  "chiave": "f5991d56a82a",
+  "colpi": 12,
+  "colpi_residui": 12,
+  "giorno": "2026-12-09",
+  "metodo": "fulmine",
+  "nome_metodo": "Fulmine — Osvaldo Manara",
+  "nota": "cadenza, coppie ((55, 25), (15, 65))",
+  "per_anno": 90,
   "ruote": [
-   "FI",
-   "RM"
+   "CA",
+   "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 12,
     "numeri": [
-     41,
-     86
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
-    "numeri": [
-     41,
-     71
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
-    "numeri": [
-     11,
-     41
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "a72bdfcdf127",
-  "colpi": 14,
-  "colpi_residui": 1,
-  "giorno": "2026-11-13",
-  "metodo": "lottofacile4",
-  "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
-  "nota": "pos 3-5 verticale",
-  "per_anno": 152,
-  "ruote": [
-   "BA",
-   "NA"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
-    "numeri": [
-     47
+     65
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 12,
     "numeri": [
-     2,
-     47
+     55,
+     65
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 12,
     "numeri": [
-     47,
-     77
+     15,
+     65
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 12,
     "numeri": [
-     17,
-     47
+     25,
+     65
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 13,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 12,
     "numeri": [
-     2,
-     17,
-     77
+     15,
+     25,
+     55,
+     65
     ],
-    "tipo": "terzina"
+    "tipo": "quartina"
    }
   ]
  },
@@ -532,20 +461,20 @@
   "avviso": null,
   "chiave": "2280c6baae97",
   "colpi": 14,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-20",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 3-4 orizzontale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "FI",
    "PA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      19,
      64
@@ -553,8 +482,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      19,
      49
@@ -562,8 +491,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      19,
      79
@@ -571,8 +500,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      49,
      64,
@@ -587,20 +516,20 @@
   "avviso": null,
   "chiave": "2ad4824a47ac",
   "colpi": 14,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-20",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 3-5 diagonale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "MI",
    "PA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      44,
      89
@@ -608,8 +537,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      29,
      89
@@ -617,8 +546,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      59,
      89
@@ -626,8 +555,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 5,
+    "colpi_giocati": 10,
+    "colpi_residui": 4,
     "numeri": [
      29,
      44,
@@ -642,20 +571,20 @@
   "avviso": null,
   "chiave": "696e3a27a542",
   "colpi": 14,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-11-26",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 1-4 orizzontale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "PA",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      20,
      65
@@ -663,8 +592,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      5,
      65
@@ -672,8 +601,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      35,
      65
@@ -681,8 +610,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      5,
      20,
@@ -697,28 +626,28 @@
   "avviso": null,
   "chiave": "b7c97ad4540d",
   "colpi": 14,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-11-26",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 2-3 diagonale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "CA",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      71
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      26,
      71
@@ -726,8 +655,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      11,
      71
@@ -735,8 +664,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      41,
      71
@@ -744,8 +673,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 8,
+    "colpi_giocati": 7,
+    "colpi_residui": 7,
     "numeri": [
      11,
      26,
@@ -760,20 +689,20 @@
   "avviso": null,
   "chiave": "28302b6ee357",
   "colpi": 14,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-11-27",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 2-5 verticale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "CA",
    "FI"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 9,
+    "colpi_giocati": 6,
+    "colpi_residui": 8,
     "numeri": [
      38,
      83
@@ -781,8 +710,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 9,
+    "colpi_giocati": 6,
+    "colpi_residui": 8,
     "numeri": [
      23,
      83
@@ -790,8 +719,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 9,
+    "colpi_giocati": 6,
+    "colpi_residui": 8,
     "numeri": [
      53,
      83
@@ -799,8 +728,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 9,
+    "colpi_giocati": 6,
+    "colpi_residui": 8,
     "numeri": [
      23,
      38,
@@ -815,20 +744,20 @@
   "avviso": null,
   "chiave": "f3d51cc9bd2d",
   "colpi": 14,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-11-28",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 2-4 diagonale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "BA",
    "CA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 10,
+    "colpi_giocati": 5,
+    "colpi_residui": 9,
     "numeri": [
      27,
      72
@@ -836,8 +765,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 10,
+    "colpi_giocati": 5,
+    "colpi_residui": 9,
     "numeri": [
      27,
      57
@@ -845,8 +774,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 10,
+    "colpi_giocati": 5,
+    "colpi_residui": 9,
     "numeri": [
      27,
      87
@@ -854,8 +783,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 10,
+    "colpi_giocati": 5,
+    "colpi_residui": 9,
     "numeri": [
      57,
      72,
@@ -870,20 +799,20 @@
   "avviso": null,
   "chiave": "89e47c12df31",
   "colpi": 14,
-  "colpi_residui": 11,
+  "colpi_residui": 10,
   "giorno": "2026-12-01",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 1-4 orizzontale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "GE",
    "NA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 11,
+    "colpi_giocati": 4,
+    "colpi_residui": 10,
     "numeri": [
      19,
      64
@@ -891,8 +820,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 11,
+    "colpi_giocati": 4,
+    "colpi_residui": 10,
     "numeri": [
      19,
      49
@@ -900,8 +829,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 11,
+    "colpi_giocati": 4,
+    "colpi_residui": 10,
     "numeri": [
      19,
      79
@@ -909,8 +838,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 11,
+    "colpi_giocati": 4,
+    "colpi_residui": 10,
     "numeri": [
      49,
      64,
@@ -925,28 +854,28 @@
   "avviso": null,
   "chiave": "91a5ba22f20c",
   "colpi": 14,
-  "colpi_residui": 13,
+  "colpi_residui": 12,
   "giorno": "2026-12-04",
   "metodo": "lottofacile4",
   "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
   "nota": "pos 1-4 verticale",
-  "per_anno": 152,
+  "per_anno": 151,
   "ruote": [
    "CA",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 13,
+    "colpi_giocati": 2,
+    "colpi_residui": 12,
     "numeri": [
      53
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 13,
+    "colpi_giocati": 2,
+    "colpi_residui": 12,
     "numeri": [
      8,
      53
@@ -954,8 +883,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 13,
+    "colpi_giocati": 2,
+    "colpi_residui": 12,
     "numeri": [
      53,
      83
@@ -963,8 +892,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 13,
+    "colpi_giocati": 2,
+    "colpi_residui": 12,
     "numeri": [
      23,
      53
@@ -972,8 +901,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 13,
+    "colpi_giocati": 2,
+    "colpi_residui": 12,
     "numeri": [
      8,
      23,
@@ -984,11 +913,74 @@
   ]
  },
  {
+  "anche_tutte": true,
+  "avviso": null,
+  "chiave": "d858f4af2a34",
+  "colpi": 14,
+  "colpi_residui": 14,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile4",
+  "nome_metodo": "Lotto Facile 4 — Ciclo-Pondometria",
+  "nota": "pos 3-4 orizzontale",
+  "per_anno": 151,
+  "ruote": [
+   "MI",
+   "VE"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 14,
+    "numeri": [
+     17
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 14,
+    "numeri": [
+     17,
+     62
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 14,
+    "numeri": [
+     17,
+     47
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 14,
+    "numeri": [
+     17,
+     77
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 14,
+    "numeri": [
+     47,
+     62,
+     77
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
   "anche_tutte": false,
   "avviso": "potenza ridotta: ambata uscita negli ultimi 6 concorsi",
   "chiave": "c0593246990b",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -999,16 +991,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      9
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      9,
      45
@@ -1016,8 +1008,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      9,
      90
@@ -1025,8 +1017,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      45,
      54
@@ -1034,8 +1026,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      54,
      90
@@ -1043,8 +1035,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      9,
      15,
@@ -1054,8 +1046,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      9,
      30,
@@ -1065,8 +1057,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      15,
      45,
@@ -1076,8 +1068,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      30,
      54,
@@ -1093,7 +1085,7 @@
   "avviso": null,
   "chiave": "fd25f0d82f7d",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1104,8 +1096,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      9,
      75
@@ -1113,8 +1105,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      9,
      30
@@ -1122,8 +1114,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      9,
      15,
@@ -1133,8 +1125,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      9,
      30,
@@ -1150,7 +1142,7 @@
   "avviso": null,
   "chiave": "2642935cb08f",
   "colpi": 10,
-  "colpi_residui": 4,
+  "colpi_residui": 3,
   "giorno": "2026-11-26",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1161,16 +1153,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      33
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      43,
      78
@@ -1178,8 +1170,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      78,
      88
@@ -1187,8 +1179,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      33,
      43
@@ -1196,8 +1188,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      33,
      88
@@ -1205,19 +1197,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
-    "numeri": [
-     13,
-     43,
-     73,
-     78
-    ],
-    "tipo": "quartina"
-   },
-   {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      28,
      58,
@@ -1227,19 +1208,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
-    "numeri": [
-     13,
-     33,
-     43,
-     73
-    ],
-    "tipo": "quartina"
-   },
-   {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      28,
      33,
@@ -1255,7 +1225,7 @@
   "avviso": "potenza ridotta: ambata uscita negli ultimi 6 concorsi",
   "chiave": "cf42092a29df",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1266,16 +1236,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      18
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      12,
      18
@@ -1283,8 +1253,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      18,
      57
@@ -1292,8 +1262,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      12,
      63
@@ -1301,8 +1271,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      57,
      63
@@ -1310,8 +1280,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      12,
      18,
@@ -1321,8 +1291,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      18,
      27,
@@ -1332,8 +1302,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      27,
      57,
@@ -1349,7 +1319,7 @@
   "avviso": "potenza ridotta: ambata uscita negli ultimi 6 concorsi",
   "chiave": "005d3c34cf4e",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1360,16 +1330,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      51
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      25,
      51
@@ -1377,8 +1347,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      51,
      70
@@ -1386,8 +1356,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      6,
      25
@@ -1395,8 +1365,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      6,
      70
@@ -1404,8 +1374,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      10,
      40,
@@ -1421,7 +1391,7 @@
   "avviso": null,
   "chiave": "cc10ced3143f",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1432,16 +1402,16 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      42
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      1,
      42
@@ -1449,8 +1419,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      42,
      46
@@ -1458,8 +1428,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      1,
      31,
@@ -1469,8 +1439,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      16,
      42,
@@ -1486,7 +1456,7 @@
   "avviso": null,
   "chiave": "2fd4ea1288e5",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1497,24 +1467,24 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      90
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      45
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      12,
      90
@@ -1522,8 +1492,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      57,
      90
@@ -1531,8 +1501,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      12,
      45
@@ -1540,8 +1510,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      45,
      57
@@ -1549,8 +1519,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      12,
      42,
@@ -1560,8 +1530,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      27,
      57,
@@ -1571,8 +1541,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      12,
      42,
@@ -1582,8 +1552,8 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      27,
      45,
@@ -1599,7 +1569,7 @@
   "avviso": null,
   "chiave": "8aa39985ddda",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1610,24 +1580,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     36
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     81
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      36,
      84
@@ -1635,8 +1589,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      36,
      39
@@ -1644,8 +1598,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      81,
      84
@@ -1653,8 +1607,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      39,
      81
@@ -1662,8 +1616,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      24,
      36,
@@ -1673,35 +1627,13 @@
     "tipo": "quartina"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     9,
-     36,
-     39,
-     69
-    ],
-    "tipo": "quartina"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      24,
      54,
      81,
      84
-    ],
-    "tipo": "quartina"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     9,
-     39,
-     69,
-     81
     ],
     "tipo": "quartina"
    }
@@ -1712,7 +1644,7 @@
   "avviso": "potenza ridotta: ambata uscita negli ultimi 6 concorsi",
   "chiave": "932d90d53c16",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "lottofacile5",
   "nome_metodo": "Lotto Facile 5 — Rita Calone",
@@ -1720,6 +1652,71 @@
   "per_anno": 224,
   "ruote": [
    "BA"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     27
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     27,
+     39
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     27,
+     84
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     9,
+     27,
+     39,
+     69
+    ],
+    "tipo": "quartina"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     24,
+     27,
+     54,
+     84
+    ],
+    "tipo": "quartina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
+  "chiave": "20134892a329",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile5",
+  "nome_metodo": "Lotto Facile 5 — Rita Calone",
+  "nota": "rilevamento 12-57",
+  "per_anno": 224,
+  "ruote": [
+   "GE"
   ],
   "sorti": [
    {
@@ -1735,7 +1732,7 @@
     "colpi_residui": 10,
     "numeri": [
      27,
-     39
+     51
     ],
     "tipo": "ambo"
    },
@@ -1743,8 +1740,64 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
+     6,
+     27
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     21,
      27,
-     84
+     51,
+     81
+    ],
+    "tipo": "quartina"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     6,
+     27,
+     36,
+     66
+    ],
+    "tipo": "quartina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": "potenza ridotta: ambata uscita negli ultimi 6 concorsi",
+  "chiave": "253e06a081de",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile5",
+  "nome_metodo": "Lotto Facile 5 — Rita Calone",
+  "nota": "rilevamento 36-81",
+  "per_anno": 224,
+  "ruote": [
+   "NA"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     9
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     9,
+     45
     ],
     "tipo": "ambo"
    },
@@ -1753,9 +1806,18 @@
     "colpi_residui": 10,
     "numeri": [
      9,
-     27,
-     39,
-     69
+     90
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     9,
+     15,
+     45,
+     75
     ],
     "tipo": "quartina"
    },
@@ -1763,123 +1825,125 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     24,
-     27,
-     54,
-     84
+     9,
+     30,
+     60,
+     90
     ],
     "tipo": "quartina"
    }
   ]
  },
  {
-  "anche_tutte": true,
+  "anche_tutte": false,
   "avviso": null,
-  "chiave": "1f9969a1fb1d",
+  "chiave": "cf30f6975510",
   "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=67 su GE/MI, B=23 su CA",
-  "per_anno": 630,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile5",
+  "nome_metodo": "Lotto Facile 5 — Rita Calone",
+  "nota": "rilevamento 7-52",
+  "per_anno": 224,
   "ruote": [
-   "GE",
-   "MI",
-   "CA"
+   "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     53,
-     60
+     21
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     66
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     5,
+     21
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     53,
-     83
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "bb19fd575c49",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=66 su FI/TO, B=24 su PA",
-  "per_anno": 630,
-  "ruote": [
-   "FI",
-   "TO",
-   "PA"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     59,
-     64
+     21,
+     50
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     64,
-     83
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "fd37e4c74788",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=19 su BA/VE, B=71 su RM",
-  "per_anno": 630,
-  "ruote": [
-   "BA",
-   "VE",
-   "RM"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     17,
-     81
+     5,
+     66
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     81,
-     88
+     50,
+     66
     ],
     "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     5,
+     21,
+     35,
+     65
+    ],
+    "tipo": "quartina"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     20,
+     21,
+     50,
+     80
+    ],
+    "tipo": "quartina"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     5,
+     35,
+     65,
+     66
+    ],
+    "tipo": "quartina"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     20,
+     50,
+     66,
+     80
+    ],
+    "tipo": "quartina"
    }
   ]
  },
@@ -1888,12 +1952,12 @@
   "avviso": null,
   "chiave": "787604e7855d",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=79 su FI/NA, B=11 su TO/VE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "FI",
    "NA",
@@ -1902,8 +1966,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      21,
      71
@@ -1911,8 +1975,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      21,
      82
@@ -1926,12 +1990,12 @@
   "avviso": null,
   "chiave": "dcc2c92b5dd7",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=11 su TO/VE, B=79 su FI/NA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "TO",
    "VE",
@@ -1940,8 +2004,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      10,
      69
@@ -1949,8 +2013,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      79,
      88
@@ -1964,12 +2028,12 @@
   "avviso": null,
   "chiave": "152e2698fa2c",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=5 su GE/MI, B=85 su PA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "GE",
    "MI",
@@ -1977,8 +2041,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      5,
      35
@@ -1986,8 +2050,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      45,
      89
@@ -2001,12 +2065,12 @@
   "avviso": null,
   "chiave": "159091db39e3",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=25 su GE/MI, B=65 su PA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "GE",
    "MI",
@@ -2014,8 +2078,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      15,
      23
@@ -2023,8 +2087,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      25,
      87
@@ -2038,12 +2102,12 @@
   "avviso": null,
   "chiave": "7df74d9ba2a2",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=19 su MI/VE, B=71 su BA/CA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "MI",
    "VE",
@@ -2052,8 +2116,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      17,
      81
@@ -2061,8 +2125,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      81,
      88
@@ -2076,12 +2140,12 @@
   "avviso": null,
   "chiave": "9df41916711c",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=85 su GE/PA, B=5 su MI",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "GE",
    "PA",
@@ -2089,8 +2153,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      55,
      76
@@ -2098,8 +2162,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      55,
      81
@@ -2113,12 +2177,12 @@
   "avviso": null,
   "chiave": "eef77749d52b",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=71 su BA/CA, B=19 su MI/VE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "BA",
    "CA",
@@ -2127,8 +2191,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      9,
      64
@@ -2136,8 +2200,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      19,
      82
@@ -2151,12 +2215,12 @@
   "avviso": null,
   "chiave": "838b0e069807",
   "colpi": 10,
-  "colpi_residui": 4,
+  "colpi_residui": 3,
   "giorno": "2026-11-26",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=52 su BA/GE, B=38 su CA/FI",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "BA",
    "GE",
@@ -2165,8 +2229,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      18,
      47
@@ -2174,8 +2238,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      28,
      84
@@ -2189,12 +2253,12 @@
   "avviso": null,
   "chiave": "85745e26f629",
   "colpi": 10,
-  "colpi_residui": 4,
+  "colpi_residui": 3,
   "giorno": "2026-11-26",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=38 su CA/FI, B=52 su BA/GE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "CA",
    "FI",
@@ -2203,8 +2267,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      34,
      72
@@ -2212,8 +2276,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      72,
      86
@@ -2227,12 +2291,12 @@
   "avviso": null,
   "chiave": "80e0c6f51f71",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=75 su GE/MI, B=15 su PA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "GE",
    "MI",
@@ -2240,8 +2304,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      65,
      67
@@ -2249,8 +2313,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      65,
      82
@@ -2264,12 +2328,12 @@
   "avviso": null,
   "chiave": "bb53622c40b1",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=83 su BA/CA, B=7 su MI",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "BA",
    "CA",
@@ -2277,8 +2341,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      74,
      77
@@ -2292,12 +2356,12 @@
   "avviso": null,
   "chiave": "570388400ae7",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=59 su NA/TO, B=31 su MI",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "NA",
    "TO",
@@ -2305,8 +2369,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      41,
      53
@@ -2314,8 +2378,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      41,
      84
@@ -2329,12 +2393,12 @@
   "avviso": null,
   "chiave": "f3d7d46f15cc",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=77 su FI/GE, B=13 su BA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "FI",
    "GE",
@@ -2342,8 +2406,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      43,
      69
@@ -2351,8 +2415,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      43,
      82
@@ -2366,12 +2430,12 @@
   "avviso": null,
   "chiave": "66d95836c3e0",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=19 su BA/PA, B=71 su MI",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "BA",
    "PA",
@@ -2379,8 +2443,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      17,
      81
@@ -2388,8 +2452,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      81,
      88
@@ -2403,12 +2467,12 @@
   "avviso": null,
   "chiave": "b2374664a229",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=84 su NA/TO, B=6 su GE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "NA",
    "TO",
@@ -2416,8 +2480,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      66,
      75
@@ -2425,8 +2489,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      66,
      81
@@ -2440,12 +2504,12 @@
   "avviso": null,
   "chiave": "37eb9f0bda16",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=2 su FI/VE, B=88 su TO",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "FI",
    "VE",
@@ -2453,8 +2517,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      2,
      68
@@ -2462,8 +2526,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      78,
      89
@@ -2477,12 +2541,12 @@
   "avviso": null,
   "chiave": "56499da87860",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=79 su NA/PA, B=11 su BA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "NA",
    "PA",
@@ -2490,8 +2554,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      21,
      71
@@ -2499,8 +2563,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      21,
      82
@@ -2514,12 +2578,12 @@
   "avviso": null,
   "chiave": "649b8728b57e",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=6 su BA/NA, B=84 su RM",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "BA",
    "NA",
@@ -2527,8 +2591,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      6,
      24
@@ -2536,8 +2600,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      34,
      89
@@ -2551,12 +2615,12 @@
   "avviso": null,
   "chiave": "c948513f7413",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=82 su GE/TO, B=8 su CA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "GE",
    "TO",
@@ -2564,8 +2628,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      73,
      88
@@ -2573,8 +2637,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      81,
      88
@@ -2588,12 +2652,12 @@
   "avviso": null,
   "chiave": "385b6f1e73d0",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=70 su FI/MI, B=20 su VE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "FI",
    "MI",
@@ -2601,8 +2665,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      20,
      63
@@ -2610,8 +2674,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      20,
      83
@@ -2625,12 +2689,12 @@
   "avviso": null,
   "chiave": "45de3bf9ded0",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=50 su FI/GE, B=40 su RM",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "FI",
    "GE",
@@ -2638,8 +2702,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      40,
      45
@@ -2647,8 +2711,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      40,
      85
@@ -2662,12 +2726,12 @@
   "avviso": null,
   "chiave": "8b0e7be0c2b8",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=77 su NA/PA, B=13 su VE",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "NA",
    "PA",
@@ -2675,8 +2739,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      43,
      69
@@ -2684,8 +2748,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      43,
      82
@@ -2699,12 +2763,12 @@
   "avviso": null,
   "chiave": "1b0792faf3dc",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=31 su CA/PA, B=59 su RM",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "CA",
    "PA",
@@ -2712,8 +2776,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      28,
      49
@@ -2721,8 +2785,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      59,
      86
@@ -2736,12 +2800,12 @@
   "avviso": null,
   "chiave": "532a7f527f71",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
   "nota": "A=53 su MI/RM, B=37 su PA",
-  "per_anno": 630,
+  "per_anno": 627,
   "ruote": [
    "MI",
    "RM",
@@ -2749,8 +2813,8 @@
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      7,
      48
@@ -2758,8 +2822,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      17,
      84
@@ -2769,294 +2833,151 @@
   ]
  },
  {
-  "anche_tutte": false,
+  "anche_tutte": true,
   "avviso": null,
-  "chiave": "51cfc4c22905",
+  "chiave": "2d0e2c8ff5ea",
   "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 2-3 somma 62",
-  "per_anno": 1049,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=83 su BA/NA, B=7 su TO",
+  "per_anno": 627,
   "ruote": [
+   "BA",
+   "NA",
+   "TO"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     74,
+     77
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     77,
+     81
+    ],
+    "tipo": "ambo"
+   }
+  ]
+ },
+ {
+  "anche_tutte": true,
+  "avviso": null,
+  "chiave": "5e718afe1c4d",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=55 su CA/MI/PA, B=35 su TO",
+  "per_anno": 627,
+  "ruote": [
+   "CA",
    "MI",
-   "NA"
+   "PA",
+   "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     8
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     8,
-     28
+     49,
+     85
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     8,
-     82
+     84,
+     85
     ],
     "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     8,
-     28,
-     82
-    ],
-    "tipo": "terzina"
    }
   ]
  },
  {
-  "anche_tutte": false,
+  "anche_tutte": true,
   "avviso": null,
-  "chiave": "7142d197bbec",
+  "chiave": "e098c5c44927",
   "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 3-4 somma 72",
-  "per_anno": 1049,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=5 su CA/VE, B=85 su BA",
+  "per_anno": 627,
   "ruote": [
    "CA",
-   "FI"
+   "VE",
+   "BA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     12,
-     18
+     5,
+     35
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     12,
-     81
+     45,
+     89
     ],
     "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     12,
-     18,
-     81
-    ],
-    "tipo": "terzina"
    }
   ]
  },
  {
-  "anche_tutte": false,
+  "anche_tutte": true,
   "avviso": null,
-  "chiave": "8a32523bcb7f",
+  "chiave": "f02d6c34374a",
   "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 3-5 somma 81",
-  "per_anno": 1049,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=32 su RM/VE, B=58 su MI",
+  "per_anno": 627,
   "ruote": [
-   "CA",
-   "NA"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     26
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     9,
-     26
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     26,
-     90
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     9,
-     26,
-     90
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "b13a95fdd307",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 2-3 somma 74",
-  "per_anno": 1049,
-  "ruote": [
-   "FI",
-   "VE"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     16,
-     20
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     20,
-     61
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     16,
-     20,
-     61
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "b907d2898849",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 4-5 somma 17",
-  "per_anno": 1049,
-  "ruote": [
-   "CA",
+   "RM",
+   "VE",
    "MI"
   ],
   "sorti": [
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     44,
-     73
+     29,
+     38
     ],
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
     "numeri": [
-     37,
-     44
+     48,
+     86
     ],
     "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     37,
-     44,
-     73
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "cc0625edb169",
-  "colpi": 10,
-  "colpi_residui": 1,
-  "giorno": "2026-11-20",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 1-3 somma 31",
-  "per_anno": 1049,
-  "ruote": [
-   "CA",
-   "GE"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     18,
-     59
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     18,
-     55
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 9,
-    "colpi_residui": 1,
-    "numeri": [
-     18,
-     55,
-     59
-    ],
-    "tipo": "terzina"
    }
   ]
  },
@@ -3065,28 +2986,28 @@
   "avviso": null,
   "chiave": "1c4659ad5b41",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 77",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "FI",
    "PA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      10
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      10,
      13
@@ -3094,8 +3015,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      10,
      31
@@ -3103,8 +3024,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      10,
      13,
@@ -3119,28 +3040,28 @@
   "avviso": null,
   "chiave": "1ed7ab944fd1",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 78",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "RM",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      90
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      12,
      90
@@ -3148,8 +3069,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      21,
      90
@@ -3157,8 +3078,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      12,
      21,
@@ -3173,20 +3094,20 @@
   "avviso": null,
   "chiave": "847455283d15",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-4 somma 49",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "FI",
    "PA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      41,
      88
@@ -3200,20 +3121,20 @@
   "avviso": null,
   "chiave": "8ac2bb6360c2",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-4 somma 31",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "MI",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      59,
      78
@@ -3221,8 +3142,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      55,
      78
@@ -3230,8 +3151,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      55,
      59,
@@ -3246,20 +3167,20 @@
   "avviso": null,
   "chiave": "a7783466a0db",
   "colpi": 10,
-  "colpi_residui": 2,
+  "colpi_residui": 1,
   "giorno": "2026-11-21",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-4 somma 78",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "GE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      12,
      74
@@ -3267,8 +3188,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      21,
      74
@@ -3276,8 +3197,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 8,
-    "colpi_residui": 2,
+    "colpi_giocati": 9,
+    "colpi_residui": 1,
     "numeri": [
      12,
      21,
@@ -3292,20 +3213,20 @@
   "avviso": null,
   "chiave": "22ca1e8f2904",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-5 somma 24",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "MI"
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      10,
      66
@@ -3313,8 +3234,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      10,
      69
@@ -3322,8 +3243,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      10,
      66,
@@ -3338,28 +3259,28 @@
   "avviso": null,
   "chiave": "3fe2aca82fdb",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-4 somma 32",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      38
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      38,
      58
@@ -3367,8 +3288,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      38,
      85
@@ -3376,8 +3297,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      38,
      58,
@@ -3392,28 +3313,28 @@
   "avviso": null,
   "chiave": "84b7d7b92251",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 55",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "FI",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      48
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      35,
      48
@@ -3421,8 +3342,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      48,
      53
@@ -3430,8 +3351,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      35,
      48,
@@ -3446,28 +3367,28 @@
   "avviso": null,
   "chiave": "8ffda1240286",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 36",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      64
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      54,
      64
@@ -3475,8 +3396,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      45,
      64
@@ -3484,8 +3405,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      45,
      54,
@@ -3500,20 +3421,20 @@
   "avviso": null,
   "chiave": "c756034de8b3",
   "colpi": 10,
-  "colpi_residui": 3,
+  "colpi_residui": 2,
   "giorno": "2026-11-24",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-3 somma 20",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 7,
-    "colpi_residui": 3,
+    "colpi_giocati": 8,
+    "colpi_residui": 2,
     "numeri": [
      7,
      82
@@ -3527,28 +3448,28 @@
   "avviso": null,
   "chiave": "4261ab253c28",
   "colpi": 10,
-  "colpi_residui": 4,
+  "colpi_residui": 3,
   "giorno": "2026-11-26",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-4 somma 23",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      66
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      66,
      67
@@ -3556,8 +3477,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      66,
      76
@@ -3565,8 +3486,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      66,
      67,
@@ -3581,20 +3502,20 @@
   "avviso": null,
   "chiave": "94edcf720d2b",
   "colpi": 10,
-  "colpi_residui": 4,
+  "colpi_residui": 3,
   "giorno": "2026-11-26",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-4 somma 72",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "RM",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      2,
      18
@@ -3602,8 +3523,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      2,
      81
@@ -3611,8 +3532,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 6,
-    "colpi_residui": 4,
+    "colpi_giocati": 7,
+    "colpi_residui": 3,
     "numeri": [
      2,
      18,
@@ -3627,20 +3548,20 @@
   "avviso": null,
   "chiave": "4b1bf4488f71",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 69",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      21,
      88
@@ -3648,8 +3569,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      12,
      88
@@ -3657,8 +3578,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      12,
      21,
@@ -3673,28 +3594,28 @@
   "avviso": null,
   "chiave": "4d9e6c173eb6",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-5 somma 51",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "MI",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      40
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      39,
      40
@@ -3702,8 +3623,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      33,
      40
@@ -3711,8 +3632,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      33,
      39,
@@ -3727,28 +3648,28 @@
   "avviso": null,
   "chiave": "688a74d6b7a4",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-4 somma 41",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "PA",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      74
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      49,
      74
@@ -3756,8 +3677,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      44,
      74
@@ -3765,8 +3686,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      44,
      49,
@@ -3781,28 +3702,20 @@
   "avviso": null,
   "chiave": "b62d35beb482",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-4 somma 21",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "CA",
    "NA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
-    "numeri": [
-     36
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      36,
      69
@@ -3810,8 +3723,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      36,
      66
@@ -3819,8 +3732,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      36,
      66,
@@ -3835,28 +3748,28 @@
   "avviso": null,
   "chiave": "b9901a0ead6c",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 70",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "FI",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      44
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      20,
      44
@@ -3864,8 +3777,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      2,
      44
@@ -3873,8 +3786,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      2,
      20,
@@ -3889,28 +3802,28 @@
   "avviso": null,
   "chiave": "ffe78df4d5ab",
   "colpi": 10,
-  "colpi_residui": 5,
+  "colpi_residui": 4,
   "giorno": "2026-11-27",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 9",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "FI",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      8
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      8,
      81
@@ -3918,8 +3831,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      8,
      18
@@ -3927,8 +3840,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 5,
-    "colpi_residui": 5,
+    "colpi_giocati": 6,
+    "colpi_residui": 4,
     "numeri": [
      8,
      18,
@@ -3943,28 +3856,28 @@
   "avviso": null,
   "chiave": "4488af44121d",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 44",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "PA",
    "TO"
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      50
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      46,
      50
@@ -3972,8 +3885,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      50,
      64
@@ -3981,8 +3894,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      46,
      50,
@@ -3997,28 +3910,28 @@
   "avviso": null,
   "chiave": "7cc7e749b36d",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 63",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "CA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      46
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      27,
      46
@@ -4026,8 +3939,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      46,
      72
@@ -4035,8 +3948,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      27,
      46,
@@ -4051,28 +3964,28 @@
   "avviso": null,
   "chiave": "d6bc3fd3ef83",
   "colpi": 10,
-  "colpi_residui": 6,
+  "colpi_residui": 5,
   "giorno": "2026-11-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-3 somma 29",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "MI",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      10
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      10,
      61
@@ -4080,8 +3993,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      10,
      16
@@ -4089,8 +4002,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 4,
-    "colpi_residui": 6,
+    "colpi_giocati": 5,
+    "colpi_residui": 5,
     "numeri": [
      10,
      16,
@@ -4105,28 +4018,28 @@
   "avviso": null,
   "chiave": "0cee39896a74",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 55",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "CA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      40
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      40
@@ -4134,8 +4047,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      40,
      53
@@ -4143,8 +4056,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      40,
@@ -4159,20 +4072,20 @@
   "avviso": null,
   "chiave": "0e9c71114f6a",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-5 somma 45",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "CA",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      44,
      45
@@ -4180,8 +4093,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      44,
      54
@@ -4189,8 +4102,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      44,
      45,
@@ -4205,28 +4118,28 @@
   "avviso": null,
   "chiave": "1f78e35c1a8d",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 55",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "CA",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      64
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      64
@@ -4234,8 +4147,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      53,
      64
@@ -4243,8 +4156,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      53,
@@ -4259,28 +4172,28 @@
   "avviso": null,
   "chiave": "4b0730d647e3",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-4 somma 46",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      48
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      44,
      48
@@ -4288,8 +4201,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      48,
      49
@@ -4297,8 +4210,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      44,
      48,
@@ -4313,28 +4226,28 @@
   "avviso": null,
   "chiave": "57a8bd83e750",
   "colpi": 10,
-  "colpi_residui": 7,
+  "colpi_residui": 6,
   "giorno": "2026-12-01",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 55",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "RM"
   ],
   "sorti": [
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      64
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      64
@@ -4342,8 +4255,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      53,
      64
@@ -4351,8 +4264,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 3,
-    "colpi_residui": 7,
+    "colpi_giocati": 4,
+    "colpi_residui": 6,
     "numeri": [
      35,
      53,
@@ -4367,20 +4280,20 @@
   "avviso": null,
   "chiave": "ab3d3149fc90",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-3 somma 61",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "CA",
    "GE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      29,
      50
@@ -4394,20 +4307,20 @@
   "avviso": null,
   "chiave": "eef08d392ce7",
   "colpi": 10,
-  "colpi_residui": 8,
+  "colpi_residui": 7,
   "giorno": "2026-12-03",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-5 somma 26",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "MI"
   ],
   "sorti": [
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      64,
      72
@@ -4415,8 +4328,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      46,
      72
@@ -4424,8 +4337,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 2,
-    "colpi_residui": 8,
+    "colpi_giocati": 3,
+    "colpi_residui": 7,
     "numeri": [
      46,
      64,
@@ -4440,28 +4353,28 @@
   "avviso": null,
   "chiave": "3d2f4f74d1f7",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 1-2 somma 72",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "GE",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      24
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      18,
      24
@@ -4469,8 +4382,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      24,
      81
@@ -4478,8 +4391,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      18,
      24,
@@ -4494,28 +4407,28 @@
   "avviso": null,
   "chiave": "ae2abdc17cfe",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 4-5 somma 33",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "MI",
    "PA"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      64
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      57,
      64
@@ -4523,8 +4436,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      64,
      75
@@ -4532,8 +4445,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      57,
      64,
@@ -4548,28 +4461,28 @@
   "avviso": null,
   "chiave": "bdb704da6ac9",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-4 somma 34",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "CA",
    "GE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      72
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      56,
      72
@@ -4577,8 +4490,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      65,
      72
@@ -4586,8 +4499,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      56,
      65,
@@ -4602,28 +4515,28 @@
   "avviso": null,
   "chiave": "e279b5184bc5",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 3-4 somma 33",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      26
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      26,
      57
@@ -4631,8 +4544,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      26,
      75
@@ -4640,8 +4553,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      26,
      57,
@@ -4656,28 +4569,28 @@
   "avviso": null,
   "chiave": "f9e4033438f2",
   "colpi": 10,
-  "colpi_residui": 9,
+  "colpi_residui": 8,
   "giorno": "2026-12-04",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-5 somma 59",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "GE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      10
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      10,
      31
@@ -4685,8 +4598,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      10,
      13
@@ -4694,8 +4607,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 1,
-    "colpi_residui": 9,
+    "colpi_giocati": 2,
+    "colpi_residui": 8,
     "numeri": [
      10,
      13,
@@ -4710,28 +4623,28 @@
   "avviso": null,
   "chiave": "065caed8b8c2",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-3 somma 82",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "PA",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      66
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      8,
      66
@@ -4739,8 +4652,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      66,
      80
@@ -4748,8 +4661,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      8,
      66,
@@ -4764,28 +4677,28 @@
   "avviso": null,
   "chiave": "2dddfc9e6619",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-5 somma 24",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "TO",
    "VE"
   ],
   "sorti": [
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      66
     ],
     "tipo": "ambata"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      66,
      66
@@ -4793,8 +4706,8 @@
     "tipo": "ambo"
    },
    {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
     "numeri": [
      66,
      69
@@ -4808,22 +4721,76 @@
   "avviso": null,
   "chiave": "9852314f46c3",
   "colpi": 10,
-  "colpi_residui": 10,
+  "colpi_residui": 9,
   "giorno": "2026-12-05",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
   "nota": "pos 2-5 somma 78",
-  "per_anno": 1049,
+  "per_anno": 1041,
   "ruote": [
    "BA",
    "RM"
   ],
   "sorti": [
    {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     28
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     12,
+     28
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     21,
+     28
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 1,
+    "colpi_residui": 9,
+    "numeri": [
+     12,
+     21,
+     28
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
+  "chiave": "a1f6493657f0",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile1",
+  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
+  "nota": "pos 1-3 somma 52",
+  "per_anno": 1041,
+  "ruote": [
+   "BA",
+   "NA"
+  ],
+  "sorti": [
+   {
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     28
+     32
     ],
     "tipo": "ambata"
    },
@@ -4831,8 +4798,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     12,
-     28
+     32,
+     38
     ],
     "tipo": "ambo"
    },
@@ -4840,8 +4807,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     21,
-     28
+     32,
+     83
     ],
     "tipo": "ambo"
    },
@@ -4849,9 +4816,63 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     12,
-     21,
-     28
+     32,
+     38,
+     83
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
+  "chiave": "702326f0a3c9",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-09",
+  "metodo": "lottofacile1",
+  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
+  "nota": "pos 3-5 somma 67",
+  "per_anno": 1041,
+  "ruote": [
+   "PA",
+   "VE"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     40
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     23,
+     40
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     32,
+     40
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     23,
+     32,
+     40
     ],
     "tipo": "terzina"
    }

@@ -2005,3 +2005,14 @@
 20261205|lottofacile1|BA,RM|10|0|ambata:28;ambo:12-28;ambo:21-28;terzina:12-21-28|pos 2-5 somma 78|
 20261205|lottofacile1|PA,VE|10|0|ambata:66;ambo:8-66;ambo:66-80;terzina:8-66-80|pos 2-3 somma 82|
 20261205|lottofacile1|TO,VE|10|0|ambata:66;ambo:66-66;ambo:66-69|pos 2-5 somma 24|
+20261209|ambosecco_caotico|BA,NA,TO|10|1|ambo:74-77;ambo:77-81|A=83 su BA/NA, B=7 su TO|
+20261209|ambosecco_caotico|CA,MI,PA,TO|10|1|ambo:49-85;ambo:84-85|A=55 su CA/MI/PA, B=35 su TO|
+20261209|ambosecco_caotico|CA,VE,BA|10|1|ambo:5-35;ambo:45-89|A=5 su CA/VE, B=85 su BA|
+20261209|ambosecco_caotico|RM,VE,MI|10|1|ambo:29-38;ambo:48-86|A=32 su RM/VE, B=58 su MI|
+20261209|lottofacile5|GE|10|0|ambata:27;ambo:27-51;ambo:6-27;quartina:21-27-51-81;quartina:6-27-36-66|rilevamento 12-57|
+20261209|lottofacile5|NA|10|0|ambata:9;ambo:9-45;ambo:9-90;quartina:9-15-45-75;quartina:9-30-60-90|rilevamento 36-81|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261209|lottofacile5|TO|10|0|ambata:21;ambata:66;ambo:5-21;ambo:21-50;ambo:5-66;ambo:50-66;quartina:5-21-35-65;quartina:20-21-50-80;quartina:5-35-65-66;quartina:20-50-66-80|rilevamento 7-52|
+20261209|lottofacile1|BA,NA|10|0|ambata:32;ambo:32-38;ambo:32-83;terzina:32-38-83|pos 1-3 somma 52|
+20261209|fulmine|CA,VE|12|0|ambata:65;ambo:55-65;ambo:15-65;ambo:25-65;quartina:15-25-55-65|cadenza, coppie ((55, 25), (15, 65))|
+20261209|lottofacile4|MI,VE|14|1|ambata:17;ambo:17-62;ambo:17-47;ambo:17-77;terzina:47-62-77|pos 3-4 orizzontale|
+20261209|lottofacile1|PA,VE|10|0|ambata:40;ambo:23-40;ambo:32-40;terzina:23-32-40|pos 3-5 somma 67|

@@ -1,10 +1,8 @@
 {
  "date": [
-  "2026-12-10",
-  "2026-12-11",
-  "2026-12-12"
+  "2026-12-09"
  ],
- "motivo": "Il calendario ufficiale elenca solo i concorsi gia' avvenuti. Date proiettate dai giorni di concorso recenti: le feste possono spostarle.",
+ "motivo": null,
  "ora": "20:00",
- "stimato": true
+ "stimato": false
 }
