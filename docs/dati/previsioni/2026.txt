@@ -2027,3 +2027,19 @@
 20261210|lottofacile1|GE,PA|10|0|ambata:34;ambo:34-39;ambo:33-34;terzina:33-34-39|pos 1-3 somma 51|
 20261210|lottofacile1|PA,VE|10|0|ambata:38;ambo:8-38;ambo:38-80;terzina:8-38-80|pos 3-4 somma 82|
 20261210|lottofacile1|RM,VE|10|0|ambata:84;ambo:75-84;ambo:57-84;terzina:57-75-84|pos 2-4 somma 15|
+20261211|ambosecco_caotico|BA,FI,MI|10|1|ambo:40-45;ambo:40-85|A=50 su BA/FI, B=40 su MI|
+20261211|ambosecco_caotico|MI,NA,TO|10|1|ambo:7-13;ambo:23-89|A=7 su MI/NA, B=83 su TO|
+20261211|ambosecco_caotico|MI,RM,TO|10|1|ambo:43-62;ambo:62-85|A=48 su MI/RM, B=42 su TO|
+20261211|ambosecco_caotico|NA,PA,RM|10|1|ambo:73-88;ambo:81-88|A=82 su NA/PA, B=8 su RM|
+20261211|ambosecco_caotico|NA,TO,FI|10|1|ambo:9-80;ambo:80-89|A=10 su NA/TO, B=80 su FI|
+20261211|lottofacile5|NA|10|0|ambata:84;ambata:39;ambo:20-84;ambo:65-84;ambo:20-39;ambo:39-65;quartina:20-50-80-84;quartina:5-35-65-84;quartina:20-39-50-80;quartina:5-35-39-65|rilevamento 1-46|
+20261211|lottofacile5|PA|10|0|ambata:60;ambata:15;ambo:60-82;ambo:37-60;ambo:15-82;ambo:15-37;quartina:22-52-60-82;quartina:7-37-60-67;quartina:15-22-52-82;quartina:7-15-37-67|rilevamento 23-68|
+20261211|fulmine|BA,RM|12|0|ambata:78;ambo:38-78;ambo:48-78;ambo:8-78;quartina:8-38-48-78|cadenza, coppie ((38, 48), (78, 8))|
+20261211|lottofacile4|CA,MI|14|1|ambata:55;ambo:10-55;ambo:55-85;ambo:25-55;terzina:10-25-85|pos 1-2 verticale|
+20261211|lottofacile4|CA,NA|14|1|ambata:47;ambo:2-47;ambo:47-77;ambo:17-47;terzina:2-17-77|pos 1-5 verticale|
+20261211|lottofacile1|FI,PA|10|0|ambata:46;ambo:46-89;ambo:46-88;terzina:46-88-89|pos 2-4 somma 1|
+20261211|unsoloambosecco|FI,PA|10|1|ambo:28-56|S=28 su|38, 41, 50, 68, 77, 80
+20261211|lottofacile1|FI,TO|10|0|ambata:20;ambo:20-85;ambo:20-58;terzina:20-58-85|pos 3-5 somma 5|
+20261211|lottofacile1|GE,MI|10|0|ambata:80;ambo:80-86;ambo:68-80;terzina:68-80-86|pos 4-5 somma 4|
+20261211|lottofacile1|MI,PA|10|0|ambata:64;ambo:35-64;ambo:53-64;terzina:35-53-64|pos 1-2 somma 55|
+20261211|lottofacile1|NA,TO|10|0|ambata:40;ambo:40-73;ambo:37-40;terzina:37-40-73|pos 1-4 somma 17|
