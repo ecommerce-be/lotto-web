@@ -2043,3 +2043,10 @@
 20261211|lottofacile1|GE,MI|10|0|ambata:80;ambo:80-86;ambo:68-80;terzina:68-80-86|pos 4-5 somma 4|
 20261211|lottofacile1|MI,PA|10|0|ambata:64;ambo:35-64;ambo:53-64;terzina:35-53-64|pos 1-2 somma 55|
 20261211|lottofacile1|NA,TO|10|0|ambata:40;ambo:40-73;ambo:37-40;terzina:37-40-73|pos 1-4 somma 17|
+20261212|ambosecco_caotico|GE,TO,FI|10|1|ambo:21-37;ambo:47-87|A=23 su GE/TO, B=67 su FI|
+20261212|ambosecco_caotico|NA,RM,BA|10|1|ambo:7-48;ambo:17-84|A=53 su NA/RM, B=37 su BA|
+20261212|lottofacile5|MI|10|0|ambata:33;ambo:33-73;ambo:28-33;quartina:13-33-43-73;quartina:28-33-58-88|rilevamento 14-59|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261212|lottofacile1|CA,PA|10|0|ambata:8;ambo:8-84;ambo:8-48;terzina:8-48-84|pos 2-3 somma 6|
+20261212|lottofacile1|CA,RM|10|0|ambata:28;ambo:28-38;ambo:28-83;terzina:28-38-83|pos 1-4 somma 52|
+20261212|lottofacile4|FI,PA|14|1|ambata:39;ambo:39-84;ambo:39-69;ambo:9-39;terzina:9-69-84|pos 1-2 diagonale|
+20261212|lottofacile4|RM,TO|14|1|ambata:79;ambo:34-79;ambo:19-79;ambo:49-79;terzina:19-34-49|pos 3-4 orizzontale/verticale|
