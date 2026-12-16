@@ -2050,3 +2050,12 @@
 20261212|lottofacile1|CA,RM|10|0|ambata:28;ambo:28-38;ambo:28-83;terzina:28-38-83|pos 1-4 somma 52|
 20261212|lottofacile4|FI,PA|14|1|ambata:39;ambo:39-84;ambo:39-69;ambo:9-39;terzina:9-69-84|pos 1-2 diagonale|
 20261212|lottofacile4|RM,TO|14|1|ambata:79;ambo:34-79;ambo:19-79;ambo:49-79;terzina:19-34-49|pos 3-4 orizzontale/verticale|
+20261215|ambosecco_caotico|BA,VE,GE|10|1|ambo:34-72;ambo:72-86|A=38 su BA/VE, B=52 su GE|
+20261215|ambosecco_caotico|FI,GE,PA|10|1|ambo:3-16;ambo:13-88|A=17 su FI/GE, B=73 su PA|
+20261215|ambosecco_caotico|GE,RM,MI,NA|10|1|ambo:53-60;ambo:53-83|A=67 su GE/RM, B=23 su MI/NA|
+20261215|ambosecco_caotico|MI,NA,GE,RM|10|1|ambo:21-37;ambo:47-87|A=23 su MI/NA, B=67 su GE/RM|
+20261215|lottofacile5|NA|10|0|ambata:60;ambata:15;ambo:60-82;ambo:37-60;ambo:15-82;ambo:15-37;quartina:22-52-60-82;quartina:7-37-60-67;quartina:15-22-52-82;quartina:7-15-37-67|rilevamento 23-68|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261215|lottofacile1|BA,NA|10|0|ambata:4;ambo:4-75;ambo:4-57;terzina:4-57-75|pos 4-5 somma 15|
+20261215|lottofacile1|CA,GE|10|0|ambata:16;ambo:16-60;ambo:6-16;terzina:6-16-60|pos 2-5 somma 30|
+20261215|lottofacile4|CA,TO|14|1|ambata:23;ambo:23-68;ambo:23-53;ambo:23-83;terzina:53-68-83|pos 2-3 orizzontale|
+20261215|lottofacile1|RM,VE|10|0|ambata:88;ambo:45-88;ambo:54-88;terzina:45-54-88|pos 2-3 somma 45|
