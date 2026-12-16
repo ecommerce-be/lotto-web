@@ -3196,26 +3196,27 @@
  {
   "anche_tutte": true,
   "avviso": null,
-  "chiave": "c68284861adb",
+  "chiave": "198ea0c6dd5f",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-15",
   "metodo": "ambosecco_caotico",
   "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=38 su BA/VE, B=52 su GE",
+  "nota": "A=23 su MI/NA, B=67 su GE/RM",
   "per_anno": 632,
   "ruote": [
-   "BA",
-   "VE",
-   "GE"
+   "MI",
+   "NA",
+   "GE",
+   "RM"
   ],
   "sorti": [
    {
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     34,
-     72
+     21,
+     37
     ],
     "tipo": "ambo"
    },
@@ -3223,8 +3224,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     72,
-     86
+     47,
+     87
     ],
     "tipo": "ambo"
    }
@@ -3270,6 +3271,43 @@
  {
   "anche_tutte": true,
   "avviso": null,
+  "chiave": "c68284861adb",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-15",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=38 su BA/VE, B=52 su GE",
+  "per_anno": 632,
+  "ruote": [
+   "BA",
+   "VE",
+   "GE"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     34,
+     72
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     72,
+     86
+    ],
+    "tipo": "ambo"
+   }
+  ]
+ },
+ {
+  "anche_tutte": true,
+  "avviso": null,
   "chiave": "f7e22b9cd3b0",
   "colpi": 10,
   "colpi_residui": 10,
@@ -3300,44 +3338,6 @@
     "numeri": [
      53,
      83
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "198ea0c6dd5f",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-15",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=23 su MI/NA, B=67 su GE/RM",
-  "per_anno": 632,
-  "ruote": [
-   "MI",
-   "NA",
-   "GE",
-   "RM"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     21,
-     37
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     47,
-     87
     ],
     "tipo": "ambo"
    }
@@ -5010,6 +5010,60 @@
  {
   "anche_tutte": false,
   "avviso": null,
+  "chiave": "5e4c7e533f1e",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-15",
+  "metodo": "lottofacile1",
+  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
+  "nota": "pos 2-3 somma 45",
+  "per_anno": 1044,
+  "ruote": [
+   "RM",
+   "VE"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     88
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     45,
+     88
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     54,
+     88
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     45,
+     54,
+     88
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
   "chiave": "7ab99906fc53",
   "colpi": 10,
   "colpi_residui": 10,
@@ -5110,60 +5164,6 @@
      6,
      16,
      60
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "5e4c7e533f1e",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-15",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 2-3 somma 45",
-  "per_anno": 1044,
-  "ruote": [
-   "RM",
-   "VE"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     88
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     45,
-     88
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     54,
-     88
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     45,
-     54,
-     88
     ],
     "tipo": "terzina"
    }
