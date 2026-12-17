@@ -2059,3 +2059,8 @@
 20261215|lottofacile1|CA,GE|10|0|ambata:16;ambo:16-60;ambo:6-16;terzina:6-16-60|pos 2-5 somma 30|
 20261215|lottofacile4|CA,TO|14|1|ambata:23;ambo:23-68;ambo:23-53;ambo:23-83;terzina:53-68-83|pos 2-3 orizzontale|
 20261215|lottofacile1|RM,VE|10|0|ambata:88;ambo:45-88;ambo:54-88;terzina:45-54-88|pos 2-3 somma 45|
+20261217|ambosecco_caotico|CA,VE,MI|10|1|ambo:58-75;ambo:75-83|A=65 su CA/VE, B=25 su MI|
+20261217|ambosecco_caotico|MI,VE,CA|10|1|ambo:40-45;ambo:40-85|A=50 su MI/VE, B=40 su CA|
+20261217|ambosecco_caotico|PA,TO,FI|10|1|ambo:43-69;ambo:43-82|A=77 su PA/TO, B=13 su FI|
+20261217|lottofacile1|GE,TO|10|0|ambata:82;ambo:37-82;ambo:73-82;terzina:37-73-82|pos 1-5 somma 53|
+20261217|lottofacile1|NA,VE|10|0|ambata:10;ambo:10-28;ambo:10-82;terzina:10-28-82|pos 2-5 somma 62|
