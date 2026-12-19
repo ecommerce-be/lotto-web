@@ -2066,3 +2066,17 @@
 20261217|lottofacile1|NA,VE|10|0|ambata:10;ambo:10-28;ambo:10-82;terzina:10-28-82|pos 2-5 somma 62|
 20261218|lottofacile1|MI,PA|10|0|ambata:42;ambo:42-43;ambo:34-42;terzina:34-42-43|pos 1-3 somma 47|
 20261218|lottofacile4|MI,VE|14|1|ambata:13;ambo:13-58;ambo:13-43;ambo:13-73;terzina:43-58-73|pos 1-5 orizzontale|
+20261219|ambosecco_caotico|CA,MI,PA,NA,RM|10|1|ambo:44-51;ambo:51-85|A=49 su CA/MI/PA, B=41 su NA/RM|
+20261219|ambosecco_caotico|FI,VE,GE|10|1|ambo:65-67;ambo:65-82|A=75 su FI/VE, B=15 su GE|
+20261219|ambosecco_caotico|FI,PA,MI|10|1|ambo:29-46;ambo:39-84|A=51 su FI/PA, B=39 su MI|
+20261219|ambosecco_caotico|NA,RM,CA,MI,PA|10|1|ambo:37-39;ambo:49-85|A=41 su NA/RM, B=49 su CA/MI/PA|
+20261219|lottofacile1|BA,MI|10|0|ambata:8;ambo:8-25;ambo:8-52;terzina:8-25-52|pos 3-4 somma 65|
+20261219|lottofacile1|BA,VE|10|0|ambata:76;ambo:49-76;ambo:44-76;terzina:44-49-76|pos 2-4 somma 41|
+20261219|lottofacile1|CA,NA|10|0|ambata:82;ambo:23-82;ambo:32-82;terzina:23-32-82|pos 1-3 somma 67|
+20261219|lottofacile1|CA,PA|10|0|ambata:66;ambo:8-66;ambo:66-80;terzina:8-66-80|pos 1-2 somma 82|
+20261219|lottofacile1|CA,RM|10|0|ambata:82;ambo:36-82;ambo:63-82;terzina:36-63-82|pos 2-4 somma 54|
+20261219|fulmine|CA,TO|12|0|ambata:76;ambo:49-76;ambo:31-76;ambo:58-76;quartina:31-49-58-76|figura, coppie ((49, 58), (31, 76))|
+20261219|lottofacile1|FI,PA|10|0|ambata:58;ambo:50-58;ambo:5-58;terzina:5-50-58|pos 3-4 somma 40|
+20261219|lottofacile1|GE,PA|10|0|ambata:66;ambo:6-66;ambo:60-66;terzina:6-60-66|pos 1-5 somma 84|
+20261219|fulmine|MI,TO|12|0|ambata:76;ambo:31-76;ambo:49-76;ambo:58-76;quartina:31-49-58-76|figura, coppie ((31, 76), (49, 58))|
+20261219|lottofacile1|NA,RM|10|0|ambata:14;ambo:14-70;ambo:7-14;terzina:7-14-70|pos 1-4 somma 20|
