@@ -2080,3 +2080,7 @@
 20261219|lottofacile1|GE,PA|10|0|ambata:66;ambo:6-66;ambo:60-66;terzina:6-60-66|pos 1-5 somma 84|
 20261219|fulmine|MI,TO|12|0|ambata:76;ambo:31-76;ambo:49-76;ambo:58-76;quartina:31-49-58-76|figura, coppie ((31, 76), (49, 58))|
 20261219|lottofacile1|NA,RM|10|0|ambata:14;ambo:14-70;ambo:7-14;terzina:7-14-70|pos 1-4 somma 20|
+20261222|ambosecco_caotico|MI,VE,BA|10|1|ambo:26-71;ambo:71-87|A=29 su MI/VE, B=61 su BA|
+20261222|ambosecco_caotico|NA,VE,CA|10|1|ambo:74-77;ambo:77-81|A=83 su NA/VE, B=7 su CA|
+20261222|lottofacile1|CA,MI|10|0|ambata:12;ambo:12-55;ambo:12-59;terzina:12-55-59|pos 2-5 somma 35|
+20261222|fulmine|MI,VE|12|0|ambata:83;ambo:65-83;ambo:29-83;ambo:47-83;quartina:29-47-65-83|figura, coppie ((65, 47), (29, 83))|
