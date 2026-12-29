@@ -2430,6 +2430,45 @@
  {
   "anche_tutte": true,
   "avviso": null,
+  "chiave": "04fade43a28c",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-28",
+  "metodo": "ambosecco_caotico",
+  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
+  "nota": "A=67 su MI/NA, B=23 su RM/TO/VE",
+  "per_anno": 628,
+  "ruote": [
+   "MI",
+   "NA",
+   "RM",
+   "TO",
+   "VE"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     53,
+     60
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     53,
+     83
+    ],
+    "tipo": "ambo"
+   }
+  ]
+ },
+ {
+  "anche_tutte": true,
+  "avviso": null,
   "chiave": "57f20728e6d7",
   "colpi": 10,
   "colpi_residui": 10,
@@ -2497,45 +2536,6 @@
     "numeri": [
      82,
      87
-    ],
-    "tipo": "ambo"
-   }
-  ]
- },
- {
-  "anche_tutte": true,
-  "avviso": null,
-  "chiave": "04fade43a28c",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-28",
-  "metodo": "ambosecco_caotico",
-  "nome_metodo": "Ambo Secco Caotico — Antonio Longo",
-  "nota": "A=67 su MI/NA, B=23 su RM/TO/VE",
-  "per_anno": 628,
-  "ruote": [
-   "MI",
-   "NA",
-   "RM",
-   "TO",
-   "VE"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     53,
-     60
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     53,
-     83
     ],
     "tipo": "ambo"
    }
@@ -4276,24 +4276,24 @@
  {
   "anche_tutte": false,
   "avviso": null,
-  "chiave": "ade1d99fef04",
+  "chiave": "266cb09e2096",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 3-5 somma 14",
+  "nota": "pos 1-3 somma 87",
   "per_anno": 1035,
   "ruote": [
-   "BA",
-   "PA"
+   "CA",
+   "FI"
   ],
   "sorti": [
    {
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     10
+     60
     ],
     "tipo": "ambata"
    },
@@ -4301,8 +4301,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     10,
-     76
+     3,
+     60
     ],
     "tipo": "ambo"
    },
@@ -4310,8 +4310,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     10,
-     67
+     30,
+     60
     ],
     "tipo": "ambo"
    },
@@ -4319,9 +4319,9 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     10,
-     67,
-     76
+     3,
+     30,
+     60
     ],
     "tipo": "terzina"
    }
@@ -4384,24 +4384,24 @@
  {
   "anche_tutte": false,
   "avviso": null,
-  "chiave": "266cb09e2096",
+  "chiave": "6f3bfd0a09ad",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 1-3 somma 87",
+  "nota": "pos 2-3 somma 87",
   "per_anno": 1035,
   "ruote": [
-   "CA",
-   "FI"
+   "MI",
+   "RM"
   ],
   "sorti": [
    {
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     60
+     38
     ],
     "tipo": "ambata"
    },
@@ -4410,7 +4410,7 @@
     "colpi_residui": 10,
     "numeri": [
      3,
-     60
+     38
     ],
     "tipo": "ambo"
    },
@@ -4419,7 +4419,7 @@
     "colpi_residui": 10,
     "numeri": [
      30,
-     60
+     38
     ],
     "tipo": "ambo"
    },
@@ -4429,7 +4429,7 @@
     "numeri": [
      3,
      30,
-     60
+     38
     ],
     "tipo": "terzina"
    }
@@ -4492,6 +4492,60 @@
  {
   "anche_tutte": false,
   "avviso": null,
+  "chiave": "ade1d99fef04",
+  "colpi": 10,
+  "colpi_residui": 10,
+  "giorno": "2026-12-28",
+  "metodo": "lottofacile1",
+  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
+  "nota": "pos 3-5 somma 14",
+  "per_anno": 1035,
+  "ruote": [
+   "BA",
+   "PA"
+  ],
+  "sorti": [
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     10
+    ],
+    "tipo": "ambata"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     10,
+     76
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     10,
+     67
+    ],
+    "tipo": "ambo"
+   },
+   {
+    "colpi_giocati": 0,
+    "colpi_residui": 10,
+    "numeri": [
+     10,
+     67,
+     76
+    ],
+    "tipo": "terzina"
+   }
+  ]
+ },
+ {
+  "anche_tutte": false,
+  "avviso": null,
   "chiave": "b964d7f1602c",
   "colpi": 10,
   "colpi_residui": 10,
@@ -4546,24 +4600,24 @@
  {
   "anche_tutte": false,
   "avviso": null,
-  "chiave": "6f3bfd0a09ad",
+  "chiave": "d20e945f9f04",
   "colpi": 10,
   "colpi_residui": 10,
   "giorno": "2026-12-28",
   "metodo": "lottofacile1",
   "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 2-3 somma 87",
+  "nota": "pos 2-5 somma 26",
   "per_anno": 1035,
   "ruote": [
-   "MI",
-   "RM"
+   "PA",
+   "VE"
   ],
   "sorti": [
    {
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     38
+     80
     ],
     "tipo": "ambata"
    },
@@ -4571,8 +4625,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     3,
-     38
+     64,
+     80
     ],
     "tipo": "ambo"
    },
@@ -4580,8 +4634,8 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     30,
-     38
+     46,
+     80
     ],
     "tipo": "ambo"
    },
@@ -4589,9 +4643,9 @@
     "colpi_giocati": 0,
     "colpi_residui": 10,
     "numeri": [
-     3,
-     30,
-     38
+     46,
+     64,
+     80
     ],
     "tipo": "terzina"
    }
@@ -4646,60 +4700,6 @@
      3,
      30,
      38
-    ],
-    "tipo": "terzina"
-   }
-  ]
- },
- {
-  "anche_tutte": false,
-  "avviso": null,
-  "chiave": "d20e945f9f04",
-  "colpi": 10,
-  "colpi_residui": 10,
-  "giorno": "2026-12-28",
-  "metodo": "lottofacile1",
-  "nome_metodo": "Lotto Facile — Il Metodo Vincente",
-  "nota": "pos 2-5 somma 26",
-  "per_anno": 1035,
-  "ruote": [
-   "PA",
-   "VE"
-  ],
-  "sorti": [
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     80
-    ],
-    "tipo": "ambata"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     64,
-     80
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     46,
-     80
-    ],
-    "tipo": "ambo"
-   },
-   {
-    "colpi_giocati": 0,
-    "colpi_residui": 10,
-    "numeri": [
-     46,
-     64,
-     80
     ],
     "tipo": "terzina"
    }
