@@ -2108,3 +2108,7 @@
 20261228|lottofacile1|MI,RM|10|0|ambata:38;ambo:3-38;ambo:30-38;terzina:3-30-38|pos 2-3 somma 87|
 20261228|lottofacile1|NA,VE|10|0|ambata:38;ambo:3-38;ambo:30-38;terzina:3-30-38|pos 1-4 somma 87|
 20261228|lottofacile1|PA,VE|10|0|ambata:80;ambo:64-80;ambo:46-80;terzina:46-64-80|pos 2-5 somma 26|
+20261229|ambosecco_caotico|CA,TO,NA|10|1|ambo:7-13;ambo:23-89|A=7 su CA/TO, B=83 su NA|
+20261229|lottofacile5|BA|10|0|ambata:51;ambata:6;ambo:49-51;ambo:4-51;ambo:6-49;ambo:4-6;quartina:19-49-51-79;quartina:4-34-51-64;quartina:6-19-49-79;quartina:4-6-34-64|rilevamento 20-65|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261229|lottofacile1|CA,TO|10|0|ambata:28;ambo:28-56;ambo:28-65;terzina:28-56-65|pos 1-2 somma 34|
+20261229|lottofacile1|GE,RM|10|0|ambata:52;ambo:52-76;ambo:52-67;terzina:52-67-76|pos 1-5 somma 14|
