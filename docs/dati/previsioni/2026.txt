@@ -2112,3 +2112,14 @@
 20261229|lottofacile5|BA|10|0|ambata:51;ambata:6;ambo:49-51;ambo:4-51;ambo:6-49;ambo:4-6;quartina:19-49-51-79;quartina:4-34-51-64;quartina:6-19-49-79;quartina:4-6-34-64|rilevamento 20-65|potenza ridotta: ambata uscita negli ultimi 6 concorsi
 20261229|lottofacile1|CA,TO|10|0|ambata:28;ambo:28-56;ambo:28-65;terzina:28-56-65|pos 1-2 somma 34|
 20261229|lottofacile1|GE,RM|10|0|ambata:52;ambo:52-76;ambo:52-67;terzina:52-67-76|pos 1-5 somma 14|
+20261230|ambosecco_caotico|BA,VE,CA|10|1|ambo:21-71;ambo:21-82|A=79 su BA/VE, B=11 su CA|
+20261230|ambosecco_caotico|CA,GE,PA,RM|10|1|ambo:6-24;ambo:34-89|A=6 su CA/GE/PA, B=84 su RM|
+20261230|ambosecco_caotico|CA,PA,TO|10|1|ambo:4-46;ambo:56-89|A=4 su CA/PA, B=86 su TO|
+20261230|ambosecco_caotico|MI,TO,VE|10|1|ambo:55-76;ambo:55-81|A=85 su MI/TO, B=5 su VE|
+20261230|lottofacile5|BA|10|0|ambata:12;ambata:57;ambo:12-59;ambo:12-14;ambo:57-59;ambo:14-57;quartina:12-29-59-89;quartina:12-14-44-74;quartina:29-57-59-89;quartina:14-44-57-74|rilevamento 34-79|
+20261230|lottofacile1|BA,MI|10|0|ambata:64;ambo:54-64;ambo:45-64;terzina:45-54-64|pos 2-4 somma 36|
+20261230|lottofacile1|BA,NA|10|0|ambata:58;ambo:13-58;ambo:31-58;terzina:13-31-58|pos 3-5 somma 77|
+20261230|lottofacile1|BA,TO|10|0|ambata:88;ambo:67-88;ambo:76-88;terzina:67-76-88|pos 1-3 somma 23|
+20261230|fulmine|CA,NA|12|0|ambata:38;ambo:11-38;ambo:2-38;ambo:29-38;quartina:2-11-29-38|figura, coppie ((11, 29), (38, 2))|
+20261230|lottofacile1|FI,PA|10|0|ambata:12;ambo:12-68;ambo:12-86;terzina:12-68-86|pos 1-3 somma 22|
+20261230|lottofacile1|FI,VE|10|0|ambata:46;ambo:17-46;ambo:46-71;terzina:17-46-71|pos 3-4 somma 73|
