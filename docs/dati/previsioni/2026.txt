@@ -2123,3 +2123,11 @@
 20261230|fulmine|CA,NA|12|0|ambata:38;ambo:11-38;ambo:2-38;ambo:29-38;quartina:2-11-29-38|figura, coppie ((11, 29), (38, 2))|
 20261230|lottofacile1|FI,PA|10|0|ambata:12;ambo:12-68;ambo:12-86;terzina:12-68-86|pos 1-3 somma 22|
 20261230|lottofacile1|FI,VE|10|0|ambata:46;ambo:17-46;ambo:46-71;terzina:17-46-71|pos 3-4 somma 73|
+20261231|ambosecco_caotico|CA,FI,RM,GE,NA|10|1|ambo:42-73;ambo:73-85|A=47 su CA/FI/RM, B=43 su GE/NA|
+20261231|ambosecco_caotico|GE,NA,CA,FI,RM|10|1|ambo:17-39;ambo:27-85|A=43 su GE/NA, B=47 su CA/FI/RM|
+20261231|ambosecco_caotico|MI,VE,FI|10|1|ambo:66-76;ambo:76-82|A=74 su MI/VE, B=16 su FI|
+20261231|ambosecco_caotico|PA,TO,BA|10|1|ambo:74-77;ambo:77-81|A=83 su PA/TO, B=7 su BA|
+20261231|lottofacile5|BA|10|0|ambata:21;ambo:5-21;ambo:21-50;quartina:5-21-35-65;quartina:20-21-50-80|rilevamento 7-52|potenza ridotta: ambata uscita negli ultimi 6 concorsi
+20261231|lottofacile5|NA|10|0|ambata:9;ambo:9-45;ambo:9-90;quartina:9-15-45-75;quartina:9-30-60-90|rilevamento 36-81|
+20261231|lottofacile1|CA,TO|10|0|ambata:46;ambo:4-46;ambo:40-46;terzina:4-40-46|pos 1-5 somma 86|
+20261231|lottofacile4|GE,NA|14|1|ambata:31;ambo:31-76;ambo:31-61;ambo:1-31;terzina:1-61-76|pos 4-5 orizzontale|
